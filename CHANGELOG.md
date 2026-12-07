@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.1 (2026-12-07)
+
+- Tracker cache-bust version follows TRACKER_VERSION (1.2.1): sites with heavy
+  VPN/proxy or in-app browser traffic now resolve more visitor countries.
+
 ## 1.3.0 (2026-11-20)
 
 - Shopware 6.7 compatibility: the plugin now declares `shopware/core ~6.7.0`
