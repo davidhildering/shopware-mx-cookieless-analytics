@@ -2,8 +2,8 @@
 
 ## 1.4.0 (2026-12-17)
 
-- Orders now show which channel, campaign and country they came from, also when
-  the payment is confirmed later.
+- Orders now show which channel, campaign and country they came from, when
+  they are paid within 24 hours.
 - The checkout funnel now includes the step where a visitor starts the checkout.
 - Fixed: the checkout funnel counted all orders of a day as one buyer.
 
