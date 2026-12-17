@@ -154,6 +154,8 @@ class OrderPaidSubscriber implements EventSubscriberInterface
                 'order_id' => $order->getOrderNumber(),
                 'items' => self::itemsProp(json_encode($items)),
                 'discount_code' => $discountCode,
+                // The visit this order came from, see CheckoutVisitSubscriber.
+                'visit' => ($order->getCustomFields() ?? [])[CheckoutVisitSubscriber::FIELD] ?? '',
             ], static fn ($v) => $v !== '' && $v !== null),
         ];
 

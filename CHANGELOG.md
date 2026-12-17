@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.4.0 (2026-12-17)
+
+- Orders now show which channel, campaign and country they came from, also when
+  the payment is confirmed later.
+- The checkout funnel now includes the step where a visitor starts the checkout.
+- Fixed: the checkout funnel counted all orders of a day as one buyer.
+
 ## 1.3.1 (2026-12-07)
 
 - Tracker cache-bust version follows TRACKER_VERSION (1.2.1): sites with heavy

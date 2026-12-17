@@ -24,5 +24,11 @@
         <script defer
                 data-domain="{{ config('Mxcoan.config.connectedDomain') }}"
                 src="{{ config('Mxcoan.config.apiBase') }}/tracker.js?v=1.2.4"></script>
+        {# checkout_started, sent by the visitor's browser. The tracker is
+           deferred and may load later still: wait for it, at most 10 seconds.
+           MetriXs counts a reloaded page once. #}
+        {% if page is defined and page.extensions.mxcoanVisit is defined %}
+            <script>(function(n){function s(){if(window.metrixs){window.metrixs("checkout_started",{props:{{ page.extensions.mxcoanVisit.all|json_encode|raw }}})}else if(n++<20){setTimeout(s,500)}}document.readyState==="loading"?document.addEventListener("DOMContentLoaded",s):s()})(0)</script>
+        {% endif %}
     {% endif %}
 {% endblock %}
