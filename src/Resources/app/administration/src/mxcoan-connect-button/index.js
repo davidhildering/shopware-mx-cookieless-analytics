@@ -24,9 +24,9 @@ const STRINGS = {
     connect: 'Mit MetriXs verbinden',
     connecting: 'Verbindung wird gestartet …',
     failed:
-      'Die Verbindung konnte nicht gestartet werden. Prüfen Sie die MetriXs-API-URL, speichern Sie und versuchen Sie es erneut.',
+      'Die Verbindung konnte nicht gestartet werden. Prüfe die MetriXs-API-URL, speichere und versuche es erneut.',
     forbidden:
-      'Ihre Admin-Rolle darf keine Plugin-Einstellungen ändern und kann die MetriXs-Verbindung daher nicht starten.',
+      'Deine Admin-Rolle darf keine Plugin-Einstellungen ändern und kann die MetriXs-Verbindung daher nicht starten.',
   },
 }
 

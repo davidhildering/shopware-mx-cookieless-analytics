@@ -11,7 +11,7 @@
             <defaultValue>https://app.metrixs.eu</defaultValue>
             <required>true</required>
             <helpText>Only change this if you were given a different MetriXs URL.</helpText>
-            <helpText lang="de-DE">Ändern Sie das nur, wenn Sie eine andere MetriXs-URL erhalten haben.</helpText>
+            <helpText lang="de-DE">Ändere das nur, wenn du eine andere MetriXs-URL erhalten hast.</helpText>
         </input-field>
 
         <input-field type="text">
@@ -20,7 +20,7 @@
             <label lang="de-DE">Website-API-Key</label>
             <required>true</required>
             <helpText>Create one in the MetriXs dashboard: Settings → Sites → API keys.</helpText>
-            <helpText lang="de-DE">Erstellen Sie einen im MetriXs-Dashboard: Einstellungen → Websites → API-Keys.</helpText>
+            <helpText lang="de-DE">Erstelle einen im MetriXs-Dashboard: Einstellungen → Websites → API-Keys.</helpText>
         </input-field>
 
         <input-field type="bool">
