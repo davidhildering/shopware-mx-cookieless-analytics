@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.4.1 (2026-12-28)
+
+- Ask your visitors one short question at the right moment, such as "Is anything
+  holding you back?" in the cart. Switch it on in your MetriXs dashboard, under
+  Questions (Basic plan and up).
+- The tracker script is now version 1.2.5, so returning visitors get the
+  questions too.
+- The German texts now address you informally.
+
 ## 1.4.0 (2026-12-17)
 
 - Orders now show which channel, campaign and country they came from, when
